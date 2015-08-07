@@ -28,6 +28,7 @@
 - Kill enemies
 - Talk with NPCs
 - Item/loot generation
+- Destructible voxel models
 ### UI
 - Player inventory
 - Simple HUD
